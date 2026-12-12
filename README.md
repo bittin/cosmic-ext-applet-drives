@@ -2,7 +2,7 @@
 
 An applet for the COSMIC™ desktop to manage your drives. It's functional but still early in development.
 
-![A view of the open applet showing a mounted USB drive and network share.](https://raw.githubusercontent.com/cosmic-ext-orbit/cosmic-ext-applet-drives/main/resources/screenshots/screen1.png)
+![A view of the open applet showing a mounted USB drive and network share.](https://raw.githubusercontent.com/cosmic-ext-orbit/cosmic-ext-applet-drives/main/resources/screenshots/screenshot1.png)
 
 ### What we have
 
