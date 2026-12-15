@@ -56,11 +56,16 @@
     <keyword>COSMIC</keyword>
   </keywords>
   <releases>
-    <release version="0.2.0" date="2026-12-12">
+    <release version="0.2.3" date="2026-12-15">
       <url type="details">
-        https://github.com/cosmic-utils/cosmic-ext-applet-drives/releases/tag/v0.2.2
+        https://github.com/cosmic-utils/cosmic-ext-applet-drives/releases/tag/v0.2.3
       </url>
       <description>
+        <p>0.2.3</p>
+        <ul>
+            <li>Fixed overlapping with other applets.</li>
+        </ul>
+
         <p>0.2.2</p>
         <ul>
             <li>Fixing crashing issue due to the applet using an outdated libcosmic</li>
